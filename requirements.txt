@@ -1,0 +1,6 @@
+--extra-index-url https://download.pytorch.org/whl/cu126
+coqui-tts==0.28.0
+torch==2.8.0+cu126
+torchaudio==2.8.0+cu126
+transformers==4.57.6
+six==1.17.0
